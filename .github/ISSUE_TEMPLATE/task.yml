@@ -1,0 +1,32 @@
+name: Task
+description: One piece of work for one session and one pull request
+title: "[Task] "
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true when this is done, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and files
+      description: Where the work happens (folders, files, screens). Anything outside this is a new issue.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checks that prove it works (tests passing, behavior you can see, docs updated).
+    validations:
+      required: true
+  - type: textarea
+    id: donot
+    attributes:
+      label: Do not touch
+      description: Areas, files or decisions that must stay as they are.
+    validations:
+      required: false
